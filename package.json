@@ -1,0 +1,7 @@
+{
+  "name": "mcp-scope-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Small static-analysis fixture for the MCP OAuth scope experiment"
+}
